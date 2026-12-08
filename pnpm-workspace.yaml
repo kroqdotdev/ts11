@@ -6,6 +6,7 @@ allowBuilds:
   sharp: false
   unrs-resolver: false
 overrides:
-  # Security fixes in development-only tools (drizzle-kit's old esbuild loader, glob's minimatch).
+  # Security fixes in development-only tools (drizzle-kit's old esbuild loader, minimatch in glob
+  # and typescript-eslint).
   "@esbuild-kit/core-utils>esbuild": "^0.25.0"
-  "minimatch@>=7.0.0 <11.0.1": "^11.0.1"
+  "minimatch@>=7.0.0 <11.0.10": "^11.0.10"
