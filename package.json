@@ -39,7 +39,7 @@
     "drizzle-orm": "^0.45.4",
     "fflate": "^0.8.4",
     "modern-screenshot": "4.7.0",
-    "motion": "14.14.0",
+    "motion": "15.0.1",
     "next": "16.5.1",
     "next-intl": "4.16.4",
     "react": "19.3.1",
