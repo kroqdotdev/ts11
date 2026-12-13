@@ -10,3 +10,7 @@ overrides:
   # and typescript-eslint).
   "@esbuild-kit/core-utils>esbuild": "^0.25.0"
   "minimatch@>=7.0.0 <11.0.10": "^11.0.10"
+  # css-what in cheerio (css-select, cheerio-select): no cheerio release moves past css-what 6, and
+  # 8.1.0 fixes GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942 and GHSA-9j36-46c5-8qff. 8.x is ESM-only,
+  # which Node 24 loads through require(esm).
+  "css-what@<8.1.0": "^8.1.0"
