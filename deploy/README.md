@@ -7,7 +7,7 @@ The production setup: one web server running Docker, with Caddy in front on the 
 | File                    | What it does                                                                |
 | ----------------------- | --------------------------------------------------------------------------- |
 | `../compose.yml`        | The app container (`teamsheet-11`) and the Litestream backup sidecar        |
-| `litestream.yml`        | Streams every database change to the S3 bucket, with 72 hours of history    |
+| `litestream.yml`        | Streams every database change to the S3 bucket, with 60 hours of history    |
 | `teamsheet11.com.caddy` | The Caddy site: TLS, the client address in `X-Real-IP`, an 8 MB request cap |
 
 ## Deploying
@@ -22,7 +22,7 @@ container's health status in `docker ps` uses) shows it's up.
 ## Restoring the database
 
 Litestream keeps the database in the bucket and can rebuild it as of any moment in the last
-72 hours. Restoring replaces every account change since that moment, so only do it after
+60 hours. Restoring replaces every account change since that moment, so only do it after
 losing the database (a dead disk, a bad migration), not to undo one person's mistake.
 
 On the server, in `/srv/apps/teamsheet-11`:
