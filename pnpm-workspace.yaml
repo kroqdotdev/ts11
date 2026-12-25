@@ -14,3 +14,13 @@ overrides:
   # 8.1.0 fixes GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942 and GHSA-9j36-46c5-8qff. 8.x is ESM-only,
   # which Node 24 loads through require(esm).
   "css-what@<8.1.0": "^8.1.0"
+  # parse5 and domutils in cheerio: cheerio 1.2.0 is the latest release and still asks for parse5 7
+  # and domutils 3. parse5 8.1.1 fixes GHSA-wp8c-jm64-5g84 (the low-surrogate crash) and domutils
+  # 4.1.0 fixes GHSA-qx47-vpjg-465w, GHSA-pvqx-4ghw-x6gp and GHSA-5pwf-qwq7-cwxj. Both are ESM-only
+  # like css-what 8. domutils 4 also dropped findOneChild (unused here) and its re-exports of
+  # domhandler's isTag, hasChildren and friends, which cheerio-select 2 and css-select 5 still call:
+  # patches/domutils.patch puts that one line back.
+  "parse5@<8.1.1": "^8.1.1"
+  "domutils@<4.1.0": "^4.1.0"
+patchedDependencies:
+  domutils: patches/domutils.patch

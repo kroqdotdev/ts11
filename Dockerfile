@@ -6,6 +6,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3 make g+
   && rm -rf /var/lib/apt/lists/*
 RUN npm install -g pnpm@11.25.0
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+# pnpm patches for dependencies, listed in pnpm-workspace.yaml.
+COPY patches ./patches
 RUN pnpm install --frozen-lockfile
 
 FROM deps AS build
