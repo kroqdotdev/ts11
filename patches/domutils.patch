@@ -1,0 +1,22 @@
+diff --git a/dist/index.d.ts b/dist/index.d.ts
+index c55fb099d336a6ce734af89296e6e9538ceafb7b..9800ec492e98eec5b050d938ec9fd1b1a32bac99 100644
+--- a/dist/index.d.ts
++++ b/dist/index.d.ts
+@@ -5,4 +5,6 @@ export * from "./manipulation.js";
+ export * from "./querying.js";
+ export * from "./stringify.js";
+ export * from "./traversal.js";
++// Restored for cheerio-select 2 and css-select 5, which still read these from domutils (removed in 4.0.0).
++export { isTag, isCDATA, isText, isComment, isDocument, hasChildren, } from "domhandler";
+ //# sourceMappingURL=index.d.ts.map
+diff --git a/dist/index.js b/dist/index.js
+index 6ad123e0a01223041414bdc70c94fc6e0815e1c2..a932a586d3b4da78e84d7d1f06a76cd3dc594f94 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -5,4 +5,6 @@ export * from "./manipulation.js";
+ export * from "./querying.js";
+ export * from "./stringify.js";
+ export * from "./traversal.js";
++// Restored for cheerio-select 2 and css-select 5, which still read these from domutils (removed in 4.0.0).
++export { isTag, isCDATA, isText, isComment, isDocument, hasChildren, } from "domhandler";
+ //# sourceMappingURL=index.js.map
