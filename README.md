@@ -19,7 +19,7 @@ devices in step.
 
 ## Getting started
 
-You need Node 24 and pnpm 11.
+You need Node 26 and pnpm 11.
 
 ```sh
 pnpm install

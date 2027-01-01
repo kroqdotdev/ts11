@@ -20,7 +20,7 @@ cp .env.example .env.local   # set BETTER_AUTH_SECRET (openssl rand -hex 32)
 pnpm dev
 ```
 
-Node 24 and pnpm 11. No outside services are needed: mail goes to `data/dev/outbox/` and images
+Node 26 and pnpm 11. No outside services are needed: mail goes to `data/dev/outbox/` and images
 to `data/dev/objects/`.
 
 ## Before you open a pull request
